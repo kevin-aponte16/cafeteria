@@ -1,7 +1,7 @@
 public class Profesor extends Thread {
 
-    private Deposito deposito;
-    private String nombre;
+    private final Deposito deposito;
+    private final String nombre;
 
     public Profesor(String nombre, Deposito deposito) {
         this.nombre = nombre;
